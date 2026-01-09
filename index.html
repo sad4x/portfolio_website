@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Asadbek | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#languages">Languages</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+<div class="pet-layer">
+  <div class="cat"></div>
+  <div class="dog"></div>
+</div>
+
+  <div class="container">
+
+    <header>
+      <div>
+        <h1>Asadbek</h1>
+        <p class="subtitle"
+           data-en="Backend Developer / Computer Engineering Student"
+           data-kr="백엔드 개발자 / 컴퓨터공학 전공">
+          Backend Developer / Computer Engineering Student
+        </p>
+      </div>
+      <button onclick="toggleLang()">KR / EN</button>
+    </header>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 data-en="About Me" data-kr="자기소개">About Me</h2>
+      <p
+        data-en="I am a computer engineering student with strong responsibility and fast learning ability. I focus on backend development and data-driven systems using Python and SQL."
+        data-kr="책임감과 신속한 학습 능력을 바탕으로 성장해온 컴퓨터공학 전공 학생입니다. Python과 SQL을 활용한 백엔드 개발 및 데이터 기반 시스템에 관심이 있습니다.">
+        I am a computer engineering student with strong responsibility and fast learning ability.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+<section id="skills">
+  <h2 data-en="Technical Skills" data-kr="전문 기술">Technical Skills</h2>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span data-en="Python" data-kr="파이썬">Python</span>
+      <span data-en="Advanced" data-kr="상급">Advanced</span>
+    </div>
+    <div class="progress">
+      <div class="progress-bar" style="width: 85%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span data-en="SQL" data-kr="SQL">SQL</span>
+      <span data-en="Intermediate" data-kr="중급">Intermediate</span>
+    </div>
+    <div class="progress">
+      <div class="progress-bar" style="width: 65%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span data-en="Django" data-kr="장고">Django</span>
+      <span data-en="Backend Framework" data-kr="백엔드 프레임워크">Backend Framework</span>
+    </div>
+    <div class="progress">
+      <div class="progress-bar" style="width: 40%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span data-en="Computer Literacy" data-kr="컴퓨터 활용 능력">
+        Computer Literacy
+      </span>
+      <span data-en="Advanced" data-kr="상급">Advanced</span>
+    </div>
+    <div class="progress">
+      <div class="progress-bar" style="width: 80%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span data-en="Data Preparation & Presentation"
+            data-kr="자료 준비 및 발표 능력">
+        Data Preparation & Presentation
+      </span>
+      <span data-en="Good" data-kr="우수">Good</span>
+    </div>
+    <div class="progress">
+      <div class="progress-bar" style="width: 75%"></div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- LANGUAGES -->
+<section id="languages">
+  <h2 data-en="Languages" data-kr="언어 능력">Languages</h2>
+
+  <ul class="list">
+    <li data-en="Korean"
+        data-kr="한국어">
+      Korean
+    </li>
+
+    <li data-en="English"
+        data-kr="영어">
+      English
+    </li>
+
+    <li data-en="Russian"
+        data-kr="러시아어">
+      Russian
+    </li>
+
+    <li data-en="Uzbek"
+        data-kr="우즈베크어">
+      Uzbek
+    </li>
+  </ul>
+</section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 data-en="Projects" data-kr="프로젝트 경험">Projects</h2>
+
+      <div class="card">
+        <h3 data-en="Backend Website Development"
+            data-kr="웹 백엔드 개발">
+          Backend Website Development
+        </h3>
+        <p
+          data-en="Personal project using Python, SQL, and Django to build backend logic and database structure (2022)."
+          data-kr="Python, SQL, Django를 활용하여 백엔드 로직과 데이터베이스 구조를 구현한 개인 프로젝트 (2022).">
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 data-en="Student Information Management System"
+            data-kr="학생 정보 관리 시스템">
+          Student Information Management System
+        </h3>
+        <p
+          data-en="Developed a system for managing student data including registration, search, and update functions (Jan–Feb 2024)."
+          data-kr="학생 등록, 조회, 수정 기능을 포함한 학생 정보 관리 시스템 개발 (2024년 1–2월).">
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 data-en="Personal Expense Management System"
+            data-kr="개인 지출 관리 시스템">
+          Personal Expense Management System
+        </h3>
+        <p
+          data-en="Ongoing project to track and analyze personal expenses using database-driven logic (Mar 2024 – Present)."
+          data-kr="데이터베이스 기반으로 개인 지출을 기록하고 분석하는 시스템 개발 중 (2024년 3월 – 현재).">
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+  <h2 data-en="Education" data-kr="학력">Education</h2>
+
+  <p>
+    <strong
+      data-en="Gyeongsang National University"
+      data-kr="경상국립대학교">
+      Gyeongsang National University
+    </strong><br />
+
+    <span
+      data-en="Computer Engineering (Expected Graduation: 2028)"
+      data-kr="컴퓨터공학과 재학 (졸업 예정: 2028)">
+      Computer Engineering (Expected Graduation: 2028)
+    </span><br />
+
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=Gyeongsang+National+University"
+      target="_blank"
+      class="map-link"
+      data-en="View on Google Maps"
+      data-kr="구글 지도에서 보기">
+      View on Google Maps
+    </a>
+  </p>
+
+  <br />
+
+  <p>
+    <strong
+      data-en="Fergana School No. 22"
+      data-kr="페르가나 제22학교">
+      Fergana School No. 22
+    </strong><br />
+
+    <span
+      data-en="Secondary Education (2012 – 2023)"
+      data-kr="중등 교육 (2012 – 2023)">
+      Secondary Education (2012 – 2023)
+    </span><br />
+
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=Fergana+School+No.+22"
+      target="_blank"
+      class="map-link"
+      data-en="View on Google Maps"
+      data-kr="구글 지도에서 보기">
+      View on Google Maps
+    </a>
+  </p>
+</section>
+
+
+    <!-- CONTACT -->
+<section id="contact">
+  <h2 data-en="Contact Information" data-kr="연락처 정보">
+    Contact Information
+  </h2>
+
+<p>
+  <strong data-en="Email:" data-kr="이메일:">Email:</strong>
+  asadbeko422@gmail.com
+</p>
+
+
+ <p>
+  <strong data-en="Phone:" data-kr="전화번호:">Phone:</strong>
+  +82 10-5194-4477
+</p>
+
+  <p>
+    <strong data-en="GitHub:" data-kr="깃허브:">GitHub:</strong>
+    <a href="https://github.com/sad4x" target="_blank">
+      github.com/sad4x
+    </a>
+  </p>
+
+<p>
+  <strong data-en="Instagram:" data-kr="인스타그램:">Instagram:</strong>
+  <a href="https://www.instagram.com/sad.444.exe/"
+     target="_blank">
+    sad.444.exe
+  </a>
+</p>
+<button id="togglePets" class="pet-toggle">
+  Pets: ON
+</button>
+
+</section>
+
+
+
+    <footer>
+      © 2026 Asadbek
+    </footer>
+
+  </div>
+  <button id="toTop" type="button">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
